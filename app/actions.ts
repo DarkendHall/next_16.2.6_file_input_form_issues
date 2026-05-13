@@ -7,7 +7,5 @@ export async function formServerAction(_prevState: any, form: FormData): Promise
 
     console.log("Server side FormData", obj);
 
-    form.set("body", JSON.stringify(obj));
-
     return { status: 200, payload: form, error: "[]" };
 }

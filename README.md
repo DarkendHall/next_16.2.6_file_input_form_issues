@@ -3,10 +3,9 @@
 1. Run `npm run dev`
 2. Navigate to `http://localhost:3000`
 3. Type something into the `textarea`
-4. Select a file not matching the `accept` attribute of the `input` element, e.g. a `.txt` file
+4. Select a file
 5. Submit the form, all looks good
-6. Resubmit the form and the formdata on the client side and the server side will be different, the file will be the
-   only field on the server side
+6. Resubmit the form and the formdata on the client side and the server side will be different
 
 ---
 
